@@ -1,0 +1,7 @@
+<root>
+    <BehaviorTree ID="idou">
+    <Sequence name="main">
+
+    </Sequence>
+    </BehaviorTree>
+</root>
