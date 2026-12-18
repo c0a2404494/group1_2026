@@ -40,7 +40,6 @@ PROTO RedBox [
     }
     physics Physics {
       density -1
-      mass 0.030
-    }
+      mass 0.003    }
   }
 }
