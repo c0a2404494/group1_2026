@@ -6,34 +6,47 @@
 
         <!-- ーーーーーー赤ーーーーーー -->
 
+        <!-- <SetDestination name="hakomoti_idou" value="[(1.5,-0.5,0)]"/> -->
         <!-- GoToPose 赤1-->
+        <SetDestination name="hakomoti_idou" value="[(-3,2,0)]"/>
+        <GoToPose name="idou_Pose"/>
+
         <SetDetector name="dict_red" func_name="my_dtcs.d_red" id="0"/>
         <Watch name="watch"/>
         <GoToPose name="idou_Pose"/>
         <!--箱を持つ-->
         <!-- 箱持った後の移動 -->
-        <SetDestination name="hakomoti_idou" value="[(1.5,-2.5,270)]"/>
+        <SetDestination name="hakomoti_idou" value="[(-3,2,0)]"/>
+        <GoToPose name="idou_Pose"/>
+
+        <SetDestination name="hakomoti_idou" value="[(0,0,0)]"/>
         <GoToPose name="idou_Pose"/>
         <!-- 箱を置く -->
         <Mini_Walk name="minimini" target="[-10]"/>
-        <SetDestination name="hakomoti_idou" value="[(0,0,0)]"/>
-        <GoToPose name="idou_Pose"/>
+
 
 
         <!-- GoToPose 赤2-->
+        <SetDestination name="hakomoti_idou" value="[(1,4,0)]"/>
+        <GoToPose name="idou_Pose"/>
+
+
         <SetDetector name="dict_red" func_name="my_dtcs.d_red" id="0"/>
         <Watch name="watch"/>
         <GoToPose name="idou_Pose"/>
+
         <!--箱を持つ-->
         <!-- 箱持った後の移動 -->
-        <SetDestination name="hakomoti_idou" value="[(1.5,-2.5,270)]"/>
+        <SetDestination name="hakomoti_idou" value="[(0,0,0)]"/>
         <GoToPose name="idou_Pose"/>
         <!-- 箱を置く -->
         <Mini_Walk name="minimini" target="[-10]"/>
+
+
+        <!-- GoToPose 赤3-->
         <SetDestination name="hakomoti_idou" value="[(0,0,0)]"/>
         <GoToPose name="idou_Pose"/>
 
-        <!-- GoToPose 赤3-->
         <SetDetector name="dict_red" func_name="my_dtcs.d_red" id="0"/>
         <Watch name="watch"/>
         <GoToPose name="idou_Pose"/>
